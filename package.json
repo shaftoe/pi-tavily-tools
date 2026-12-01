@@ -88,6 +88,6 @@
   },
   "dependencies": {
     "@tavily/core": "^1.1.0",
-    "temporal-polyfill": "^1.0.8"
+    "temporal-polyfill": "^1.0.9"
   }
 }
