@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.8] - 2026-12-02
+
+### Fixed
+
+- **deps**: update dependency temporal-polyfill to ^1.0.9 (#117)
+
 ## [0.7.7] - 2026-11-30
 
 ### Changed
@@ -350,7 +356,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release with `web_search` tool using Tavily
 
-[unreleased]: https://github.com/shaftoe/pi-tavily-tools/compare/v0.7.7...HEAD
+[unreleased]: https://github.com/shaftoe/pi-tavily-tools/compare/v0.7.8...HEAD
+[0.7.8]: https://github.com/shaftoe/pi-tavily-tools/compare/v0.7.7...v0.7.8
 [0.7.7]: https://github.com/shaftoe/pi-tavily-tools/compare/v0.7.6...v0.7.7
 [0.7.6]: https://github.com/shaftoe/pi-tavily-tools/compare/v0.7.5...v0.7.6
 [0.7.5]: https://github.com/shaftoe/pi-tavily-tools/compare/v0.7.4...v0.7.5
