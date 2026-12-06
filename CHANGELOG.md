@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.9] - 2026-12-06
+
+### Changed
+
+- **deps-ci**: update dependency @alexanderfortin/semantic-release-keep-a-changelog to ^0.6.5 (#114)
+- **deps**: update npm dev dependencies, Pi to v1.8.0 (#108)
+
 ## [0.7.8] - 2026-12-02
 
 ### Fixed
@@ -356,7 +363,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release with `web_search` tool using Tavily
 
-[unreleased]: https://github.com/shaftoe/pi-tavily-tools/compare/v0.7.8...HEAD
+[unreleased]: https://github.com/shaftoe/pi-tavily-tools/compare/v0.7.9...HEAD
+[0.7.9]: https://github.com/shaftoe/pi-tavily-tools/compare/v0.7.8...v0.7.9
 [0.7.8]: https://github.com/shaftoe/pi-tavily-tools/compare/v0.7.7...v0.7.8
 [0.7.7]: https://github.com/shaftoe/pi-tavily-tools/compare/v0.7.6...v0.7.7
 [0.7.6]: https://github.com/shaftoe/pi-tavily-tools/compare/v0.7.5...v0.7.6
