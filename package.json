@@ -78,7 +78,7 @@
     "@typescript-eslint/parser": "^8.74.0",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/eslint-plugin": "^1.6.28",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "10.1.9",
     "prettier": "^3.10.2",
     "prettier-plugin-organize-imports": "4.3.0",
